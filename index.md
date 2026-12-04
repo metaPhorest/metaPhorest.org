@@ -34,12 +34,7 @@ hero:
   
 ## 次回のmetaPhorestセミナー 
 
-<Event
- header = "128th metaPhorest Seminar by 古山寧々 Nene Koyama + 松村寛季 Tomoki Matsumura + 阿部文香 Ayaka Abe + 佃優河 Yuga Tsukuda"
-  date = "2026年11月27日（金）19:00 @Waseda TWIns"
-  image = "/seminars/128.png"
-  link = "/seminars/128"
-/>
+
 
 <Event
  header = "129th metaPhorest Seminar by 伊藤睦実 Mutsumi Ito + AKI INOMATA"
@@ -51,6 +46,13 @@ hero:
 ## 近日開催のmetaPhorest event
 
 ### 前回のmetaPhorestセミナー
+<Event
+ header = "128th metaPhorest Seminar by 古山寧々 Nene Koyama + 松村寛季 Tomoki Matsumura + 阿部文香 Ayaka Abe + 佃優河 Yuga Tsukuda"
+  date = "2026年11月27日（金）19:00 @Waseda TWIns"
+  image = "/seminars/128.png"
+  link = "/seminars/128"
+/>
+
 <Event
  header = "127th metaPhorest Seminar by 水田雅也 Masaya Mizuta"
   date = "2026年11月20日（金）19:00 @Waseda TWIns"
