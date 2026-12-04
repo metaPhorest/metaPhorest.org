@@ -33,15 +33,20 @@ hero:
 1/8(金) 増田エリン麻耶＋池谷宥太  
   
 ## 次回のmetaPhorestセミナー 
-
-
-
 <Event
  header = "129th metaPhorest Seminar by 伊藤睦実 Mutsumi Ito + AKI INOMATA"
   date = "2026年12月04日（金）19:00 @Waseda TWIns"
   image = "/seminars/129.png"
   link = "/seminars/129"
 /> 
+
+<Event
+ header = "129th metaPhorest Seminar by 渡辺志桜里　Shiori Watanabe ＋ 小宮りさ麻吏奈 Marina Lisa Komiya"
+  date = "2026年12月11日（金）19:00 @Waseda TWIns"
+  image = "/seminars/130.jpg"
+  link = "/seminars/130"
+/> 
+
 
 ## 近日開催のmetaPhorest event
 
