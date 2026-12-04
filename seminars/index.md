@@ -16,6 +16,13 @@ prev:
   link = "/seminars/129"
 />
 
+<Event
+ header = "129th metaPhorest Seminar by 渡辺志桜里　Shiori Watanabe ＋ 小宮りさ麻吏奈 Marina Lisa Komiya"
+  date = "2026年12月11日（金）19:00 @Waseda TWIns"
+  image = "/seminars/130.jpg"
+  link = "/seminars/130"
+/> 
+
 ## アーカイブ
 
 [metaPhorest YouTube アーカイブ](https://www.youtube.com/channel/UCQJQ3ni1ug5oWOnTqxEujzw)
