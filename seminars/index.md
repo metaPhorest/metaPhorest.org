@@ -7,20 +7,18 @@ prev:
 ---
 
 # 近日開催するセミナー
-
-
 <Event
- header = "129th metaPhorest Seminar by 伊藤睦実 Mutsumi Ito + AKI INOMATA"
-  date = "2026年12月04日（金）19:00 @Waseda TWIns"
-  image = "/seminars/129.png"
-  link = "/seminars/129"
-/>
-
-<Event
- header = "129th metaPhorest Seminar by 渡辺志桜里　Shiori Watanabe ＋ 小宮りさ麻吏奈 Marina Lisa Komiya"
+ header = "130th metaPhorest Seminar by 渡辺志桜里　Shiori Watanabe ＋ 小宮りさ麻吏奈 Marina Lisa Komiya"
   date = "2026年12月11日（金）19:00 @Waseda TWIns"
   image = "/seminars/130.jpg"
   link = "/seminars/130"
+/> 
+
+<Event
+ header = "131st metaPhorest Seminar by Diane Trouillet + 福原志保 Shiho Fukuhara"
+  date = "2026年12月18日（金）19:00 @Waseda TWIns"
+  image = "/seminars/131.jpg"
+  link = "/seminars/131"
 /> 
 
 ## アーカイブ
@@ -28,6 +26,13 @@ prev:
 [metaPhorest YouTube アーカイブ](https://www.youtube.com/channel/UCQJQ3ni1ug5oWOnTqxEujzw)
 
 ### 2026
+<Event
+ header = "129th metaPhorest Seminar by 伊藤睦実 Mutsumi Ito + AKI INOMATA"
+  date = "2026年12月04日（金）19:00 @Waseda TWIns"
+  image = "/seminars/129.png"
+  link = "/seminars/129"
+/>
+ 
  <Event
  header = "128th metaPhorest Seminar by 古山寧々 Nene Koyama + 松村寛季 Tomoki Matsumura + 阿部文香 Ayaka Abe + 佃優河 Yuga Tsukuda"
   date = "2026年11月27日（金）19:00 @Waseda TWIns"
