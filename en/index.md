@@ -29,7 +29,7 @@ Fri, Nov 20 — Masaya Mizuta + Akira Fujioka
 Fri, Nov 27 — Nene Koyama + Tomoki Matsumura + Ayaka Abe + Yuga Tsukuda  
 Fri, Dec 4 — Mutsumi Ito + AKI INOMATA  
 Fri, Dec 11 — Shiori Watanabe + Marina Lisa Komiya  
-Fri, Dec 18 — Shiho Fukuhara + TBA  
+Fri, Dec 18 — Diane Trouillet + Shiho Fukuhara    
 Fri, Jan 8 — Maya Erin Masuda + Yuta Ikeya  
   
 ## Next metaPhorest Seminar
