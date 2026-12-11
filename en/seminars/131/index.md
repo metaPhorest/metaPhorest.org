@@ -1,3 +1,4 @@
+
 ---
 layout: doc
 outline: deep
@@ -17,7 +18,7 @@ Friday, December 18, 2026, 19:00–21:00
 ## 131st metaPhorest Seminar by Shiho Fukuhara + Diane Trouillet  
   
 #### This event will be primarily in English, but questions and comments in Japanese are also welcome.
-At the December 18 (Friday) metaPhorest Seminar, metaPhorest member Shiho Fukuhara will welcome Diane Trouillet, an artist-researcher based in France. Through interdisciplinary research combining art and science and focusing on interactions between microplastics and immune cells, we will explore the boundaries between the biological and the artificial, as well as the environments we share with other living beings.  
+At the December 18 (Friday) metaPhorest Seminar, we will hear from metaPhorest member Shiho Fukuhara and Diane Trouillet, an artist-researcher based in France. Fukuhara has long been a pioneer in bio(media) art and speculative design. In recent years, she has developed a series of projects that critically examine technologies and institutional environments related to the body and healthcare through thought experiments (her work is currently on view at ICC). Through interdisciplinary research combining art and science and focusing on interactions between microplastics and immune cells, Trouillet explores the boundaries between the biological and the artificial, as well as the environments we share with other living beings. Artist Maya Minder is also expected to join us, and we may invite her to give a short talk.  
 There will also be time for informal discussion after the seminar. We look forward to seeing you there!  
   
 Friday, December 18, 2026, 19:00–21:00 (approximately)  
