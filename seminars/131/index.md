@@ -42,9 +42,9 @@ The underlying hypothesis is that artistic practice constitutes a distinct mode 
 By making the creative process a space for inquiry, this research seeks to articulate artistic, scientific and technological practices in order to explore the porosity of living systems, create situations of perception and imagine alternative ways of inhabiting our ‘Plastic Condition’.
   
 #### Diane Trouillet
-Diane T. is an artist-researcher working in the field of bioart. She lives and works in Toulouse, France. Holding a PhD in Cell and Molecular Biology (2007), she conducts research at the intersection of art, biology and technology.  
-Her practice investigates our relationships with the living world and the construction of images in the Anthropocene. Through collaborations with living organisms ( bacteria, fungi, plants...) she develops artistic media and experimental setups that incorporate the temporality, variability and unpredictability of biological processes. She approaches artistic practice as a mode of inquiry into reality, creating situations of perception and questioning how we produce knowledge.  
-Since 2026, she has been pursuing a PhD in Art entitled The PlasticCell, under the supervision of Renaud Poincloux (IPBS) and Didier Christophe (LLA-CRÉATIS). Also involving LAAS-CNRS, this interdisciplinary research lies at the intersection of art, life sciences and engineering. It aims to make the interactions between microplastics and macrophages perceptible through sensory experience and explores the boundaries between the biological and the artificial. In doing so, it questions how we are progressively plasticising the world, down to our very own cells.  
+バイオアートの分野で活動するアーティスト兼研究者。フランスのトゥールーズを拠点に活動している。2007年に細胞分子生物学の博士号を取得し、アート、生物学、テクノロジーの交差領域で研究を行っている。  
+人新世（Anthropocene）における私たちと生き物の世界との関係や、イメージの生成について探求している。細菌、菌類、植物などの生物との協働を通じて、生命現象の時間性、変動性、予測不可能性を取り入れた表現媒体や実験系を開発している。芸術実践を現実を探求するための一つの方法として捉え、知覚の場を生み出すとともに、私たちがどのように知識を生み出すのかを問い直している。  
+2026年より、Renaud Poincloux（IPBS）とDidier Christophe（LLA-CRÉATIS）の指導のもと、「The PlasticCell」と題した研究に取り組み、芸術分野での博士号取得を目指している。LAAS-CNRSも参画するこの学際的な研究は、アート、生命科学、工学の交差領域に位置づけられる。マイクロプラスチックとマクロファージの相互作用を感覚的な体験を通じて知覚可能にすることを目指し、生命と人工物の境界を探求している。こうした研究を通じて、私たち自身の細胞に至るまで、世界を次第にプラスチック化している私たちのあり方を問い直している。  
 http://www.un-artist.com/
   
 #### 福原志保 Shiho Fukuhara
