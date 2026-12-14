@@ -10,7 +10,7 @@ prev:
 
 Friday, December 18, 2026, 19:00–21:00
 
-![](/public/seminars/131.jpg)
+![](/public/seminars/131.png)
 
 
   
