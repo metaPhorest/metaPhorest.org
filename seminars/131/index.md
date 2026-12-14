@@ -10,7 +10,7 @@ prev:
 
 2026年12月18日（金）19:00–21:00
 
-![](/public/seminars/131.jpg)
+![](/public/seminars/131.png)
 
 
   
