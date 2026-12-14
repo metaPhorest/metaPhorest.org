@@ -14,7 +14,7 @@ outline: deep
 <Event
  header = "131th metaPhorest Seminar by Diane Trouillet + Shiho Fukuhara"
   date = "Friday, December 18th, 2026, 19:00 @Waseda TWIns"
-  image = "/seminars/131.jpg"
+  image = "/seminars/131.png"
   link = "/seminars/131"
 />
   
