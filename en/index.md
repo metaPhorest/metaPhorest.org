@@ -29,7 +29,7 @@ Fri, Nov 20 — Masaya Mizuta + Akira Fujioka
 Fri, Nov 27 — Nene Koyama + Tomoki Matsumura + Ayaka Abe + Yuga Tsukuda  
 Fri, Dec 4 — Mutsumi Ito + AKI INOMATA  
 Fri, Dec 11 — Shiori Watanabe + Marina Lisa Komiya  
-Fri, Dec 18 — Diane Trouillet + Shiho Fukuhara    
+Fri, Dec 18 — Diane Trouillet    
 Fri, Jan 8 — Maya Erin Masuda + Yuta Ikeya  
   
 ## Next metaPhorest Seminar
@@ -41,7 +41,7 @@ Fri, Jan 8 — Maya Erin Masuda + Yuta Ikeya
 />
 
 <Event
- header = "131th metaPhorest Seminar by Diane Trouillet + Shiho Fukuhara"
+ header = "131th metaPhorest Seminar by Diane Trouillet"
   date = "Friday, December 18th, 2026, 19:00 @Waseda TWIns"
   image = "/seminars/131.png"
   link = "/seminars/131"
