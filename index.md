@@ -29,7 +29,7 @@ hero:
 11/27(金) 古山寧々＋松村寛季＋阿部文香＋佃優河  
 12/4(金) 伊藤睦実＋AKI INOMATA  
 12/11(金) 渡辺志桜里＋小宮りさ麻吏奈  
-12/18(金) Diane Trouillet＋福原志保  
+12/18(金) Diane Trouillet  
 1/8(金) 増田エリン麻耶＋池谷宥太  
   
 ## 次回のmetaPhorestセミナー 
@@ -41,7 +41,7 @@ hero:
 /> 
 
 <Event
- header = "131st metaPhorest Seminar by Diane Trouillet + 福原志保 Shiho Fukuhara"
+ header = "131st metaPhorest Seminar by Diane Trouillet"
   date = "2026年12月18日（金）19:00 @Waseda TWIns"
   image = "/seminars/131.png"
   link = "/seminars/131"
