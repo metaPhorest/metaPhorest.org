@@ -15,7 +15,7 @@ prev:
 /> 
 
 <Event
- header = "131st metaPhorest Seminar by Diane Trouillet + 福原志保 Shiho Fukuhara"
+ header = "131st metaPhorest Seminar by Diane Trouillet"
   date = "2026年12月18日（金）19:00 @Waseda TWIns"
   image = "/seminars/131.png"
   link = "/seminars/131"
