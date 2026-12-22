@@ -33,14 +33,6 @@ hero:
 1/8(金) 増田エリン麻耶＋池谷宥太  
   
 ## 次回のmetaPhorestセミナー 
-
-<Event
- header = "131st metaPhorest Seminar by Diane Trouillet"
-  date = "2026年12月18日（金）19:00 @Waseda TWIns"
-  image = "/seminars/131.png"
-  link = "/seminars/131"
-/> 
-
 <Event
  header = "132nd metaPhorest Seminar by 増田エリン麻耶 Maya Erin Masuda + 池谷宥太 Yuta Ikeya"
   date = "2027年1月8日（金）19:00 @Waseda TWIns"
@@ -51,6 +43,13 @@ hero:
 ## 近日開催のmetaPhorest event
 
 ### 前回のmetaPhorestセミナー
+<Event
+ header = "131st metaPhorest Seminar by Diane Trouillet"
+  date = "2026年12月18日（金）19:00 @Waseda TWIns"
+  image = "/seminars/131.png"
+  link = "/seminars/131"
+/> 
+
 <Event
  header = "130th metaPhorest Seminar by 渡辺志桜里　Shiori Watanabe ＋ 小宮りさ麻吏奈 Marina Lisa Komiya"
   date = "2026年12月11日（金）19:00 @Waseda TWIns"
