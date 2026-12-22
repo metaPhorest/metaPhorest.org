@@ -5,23 +5,29 @@ outline: deep
 
 ## Upcoming
 <Event
+ header = "131th metaPhorest Seminar by Diane Trouillet"
+  date = "Friday, December 18th, 2026, 19:00 @Waseda TWIns"
+  image = "/seminars/131.png"
+  link = "/seminars/131"
+/>
+
+<Event
+ header = "132nd metaPhorest Seminar by Maya Erin Masuda + Yuta Ikeya"
+  date = "Friday, January 8th, 2027, 19:00 @Waseda TWIns"
+  image = "/seminars/132.jpg"
+  link = "/seminars/132"
+/>  
+## Archive
+[metaPhorest YouTube Archive](https://www.youtube.com/channel/UCQJQ3ni1ug5oWOnTqxEujzw)
+  
+### 2026
+<Event
  header = "130th metaPhorest Seminar by Shiori Watanabe + Marina Lisa Komiya"
   date = "Friday, December 11th, 2026, 19:00 @Waseda TWIns"
   image = "/seminars/130.jpg"
   link = "/seminars/130"
 />
 
-<Event
- header = "131th metaPhorest Seminar by Diane Trouillet"
-  date = "Friday, December 18th, 2026, 19:00 @Waseda TWIns"
-  image = "/seminars/131.png"
-  link = "/seminars/131"
-/>
-  
-## Archive
-[metaPhorest YouTube Archive](https://www.youtube.com/channel/UCQJQ3ni1ug5oWOnTqxEujzw)
-  
-### 2026
 <Event
  header = "129th metaPhorest Seminar by Mutsumi Ito + AKI INOMATA"
   date = "Friday, December 4th, 2026, 19:00 @Waseda TWIns"
