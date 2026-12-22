@@ -34,23 +34,29 @@ Fri, Jan 8 — Maya Erin Masuda + Yuta Ikeya
   
 ## Next metaPhorest Seminar
 <Event
- header = "130th metaPhorest Seminar by Shiori Watanabe + Marina Lisa Komiya"
-  date = "Friday, December 11th, 2026, 19:00 @Waseda TWIns"
-  image = "/seminars/130.jpg"
-  link = "/seminars/130"
-/>
-
-<Event
  header = "131th metaPhorest Seminar by Diane Trouillet"
   date = "Friday, December 18th, 2026, 19:00 @Waseda TWIns"
   image = "/seminars/131.png"
   link = "/seminars/131"
 /> 
 
+<Event
+ header = "132nd metaPhorest Seminar by Maya Erin Masuda + Yuta Ikeya"
+  date = "Friday, January 8th, 2027, 19:00 @Waseda TWIns"
+  image = "/seminars/132.jpg"
+  link = "/seminars/132"
+/>
 
 ## Future metaPhorest event  
   
 ### Latest metaPhorest Seminar 
+<Event
+ header = "130th metaPhorest Seminar by Shiori Watanabe + Marina Lisa Komiya"
+  date = "Friday, December 11th, 2026, 19:00 @Waseda TWIns"
+  image = "/seminars/130.jpg"
+  link = "/seminars/130"
+/>
+
 <Event
  header = "129th metaPhorest Seminar by Mutsumi Ito + AKI INOMATA"
   date = "Friday, December 4th, 2026, 19:00 @Waseda TWIns"
